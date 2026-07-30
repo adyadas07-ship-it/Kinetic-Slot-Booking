@@ -1,0 +1,28 @@
+{
+  "name": "kinetic-slot-booking-server",
+  "version": "1.0.0",
+  "description": "Backend server for KineticAge Senior Wellness Slot Booking System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed:services": "node seed/seedServices.js",
+    "seed:slots": "node seed/generateSlots.js",
+    "seed": "node seed/seedServices.js && node seed/generateSlots.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.2"
+  }
+}

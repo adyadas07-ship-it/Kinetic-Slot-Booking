@@ -1,0 +1,26 @@
+{
+  "name": "kinetic-slot-booking",
+  "version": "1.0.0",
+  "description": "KineticAge Senior Wellness & Mobility Slot Booking System",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "cd server && npm start",
+    "server:dev": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client\"",
+    "seed": "cd server && node seed/seedServices.js && node seed/generateSlots.js"
+  },
+  "keywords": [
+    "mern",
+    "kinetic-age",
+    "slot-booking",
+    "senior-wellness",
+    "mongodb-transactions"
+  ],
+  "author": "KineticAge Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.4"
+  }
+}
